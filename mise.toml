@@ -1,0 +1,10 @@
+[tools]
+npm = "latest"
+rust = "latest"
+wrangler = "latest"
+
+[tasks.calendar]
+run = [
+    "cargo run",
+    "wrangler r2 object put data/misc/games.ics --file games.ics --remote"
+]
